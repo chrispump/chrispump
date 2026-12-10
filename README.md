@@ -1,6 +1,7 @@
-## Hello 👋🤓
+## Hi, I'm Chris 👋🤓
 
-I’m Chris – full-stack developer & applied computer science student from northern Germany.  
-  
-💻 Coding in Go, JavaScript/TypeScript, Kotlin, Java, C#, Python, PHP.  
-🚀 Passionate about software architecture & scalable, fault-tolerant distributed systems and cloud infrastructures.
+Senior engineer from northern Germany with a degree in applied computer science, working where software development meets security.
+
+- 🧩 I care about clean architecture and resilient, distributed systems
+- ☁️ Cloud-native infrastructure, CI/CD, and everything that keeps systems running
+- 🐹 Go is my daily driver, but I'm not dogmatic about languages and pick the right tool for the job.
